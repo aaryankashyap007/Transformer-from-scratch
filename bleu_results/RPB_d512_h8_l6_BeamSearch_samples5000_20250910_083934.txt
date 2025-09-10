@@ -1,0 +1,12 @@
+BLEU Score Results
+==================
+Configuration: RPB_d512_h8_l6
+Decoding Strategy: BeamSearch
+Number of Samples: 5000
+Timestamp: 2025-09-10 08:39:34
+==================
+
+BLEU-1: 0.4463
+BLEU-2: 0.2786
+BLEU-3: 0.1769
+BLEU-4: 0.1067

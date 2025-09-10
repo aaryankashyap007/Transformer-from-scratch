@@ -1,0 +1,12 @@
+BLEU Score Results
+==================
+Configuration: RPB_d512_h8_l6
+Decoding Strategy: TopK
+Number of Samples: 5000
+Timestamp: 2025-09-10 03:51:53
+==================
+
+BLEU-1: 0.4961
+BLEU-2: 0.3093
+BLEU-3: 0.1947
+BLEU-4: 0.1163

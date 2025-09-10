@@ -1,0 +1,12 @@
+BLEU Score Results
+==================
+Configuration: RoPE_d512_h8_l6
+Decoding Strategy: BeamSearch
+Number of Samples: 5000
+Timestamp: 2025-09-10 15:15:46
+==================
+
+BLEU-1: 0.4045
+BLEU-2: 0.2522
+BLEU-3: 0.1613
+BLEU-4: 0.0994

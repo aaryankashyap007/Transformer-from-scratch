@@ -1,0 +1,12 @@
+BLEU Score Results
+==================
+Configuration: RoPE_d512_h8_l6
+Decoding Strategy: TopK
+Number of Samples: 5000
+Timestamp: 2025-09-10 01:10:52
+==================
+
+BLEU-1: 0.5148
+BLEU-2: 0.3192
+BLEU-3: 0.2016
+BLEU-4: 0.1221

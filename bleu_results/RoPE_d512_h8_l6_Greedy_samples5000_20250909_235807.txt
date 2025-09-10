@@ -1,0 +1,12 @@
+BLEU Score Results
+==================
+Configuration: RoPE_d512_h8_l6
+Decoding Strategy: Greedy
+Number of Samples: 5000
+Timestamp: 2025-09-09 23:58:07
+==================
+
+BLEU-1: 0.4958
+BLEU-2: 0.3085
+BLEU-3: 0.1962
+BLEU-4: 0.1198
