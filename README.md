@@ -1,7 +1,3 @@
-Of course\! Here is a detailed README.md file generated based on the provided assignment details and Python code.
-
------
-
 # Assignment 1: Transformer from Scratch
 
 This project is an implementation of the Transformer architecture from scratch using PyTorch, as detailed in the paper ["Attention is All You Need"](https://arxiv.org/abs/1706.03762) by Vaswani et al. The model is designed for the task of machine translation, specifically for translating from Finnish to English.
